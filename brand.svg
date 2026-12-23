@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 64" role="img" aria-label="NOVA DECK">
+<rect x="2" y="2" width="60" height="60" rx="19" fill="#173f35"/>
+<path d="M17 43V20h7l17 15V20h7v23h-7L24 28v15z" fill="#f3ead9"/>
+<circle cx="48" cy="16" r="5" fill="#d58a54"/>
+<text x="76" y="29" font-family="Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="2" fill="#173f35">NOVA</text>
+<text x="76" y="49" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="4" fill="#b66f43">DECK</text></svg>

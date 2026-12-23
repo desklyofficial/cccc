@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3ead9"/><stop offset="1" stop-color="#d9e4d9"/></linearGradient><linearGradient id="desk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c58d60"/><stop offset="1" stop-color="#8e5c3f"/></linearGradient><filter id="s"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="900" height="680" rx="38" fill="url(#bg)"/>
+<circle cx="680" cy="150" r="110" fill="#fff" opacity=".5"/>
+<ellipse cx="460" cy="555" rx="320" ry="48" fill="#173f35" opacity=".15" filter="url(#s)"/>
+<path d="M130 425h650l-42 150H170z" fill="url(#desk)"/><path d="M170 575v54h18v-54m540 0v54h18v-54" fill="#69432f"/>
+<rect x="295" y="180" width="340" height="220" rx="18" fill="#173f35"/><rect x="309" y="194" width="312" height="190" rx="9" fill="#d9e4d9"/>
+<rect x="330" y="216" width="270" height="145" rx="5" fill="#f3ead9"/><path d="M352 252h130M352 277h190M352 302h155" stroke="#173f35" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+<path d="M260 410h410l-42 25H300z" fill="#b9c5b8"/><rect x="380" y="430" width="170" height="14" rx="7" fill="#173f35"/>
+<rect x="190" y="350" width="72" height="70" rx="10" fill="#d58a54"/><path d="M205 365h42v36h-42z" fill="#f3ead9"/><path d="M220 365v36" stroke="#d58a54" stroke-width="4"/>
+<path d="M695 275q40-45 80 0v130h-80z" fill="#b66f43"/><path d="M735 275v-55" stroke="#173f35" stroke-width="10" stroke-linecap="round"/><path d="M710 220q25-38 50 0" fill="none" stroke="#173f35" stroke-width="10" stroke-linecap="round"/>
+<rect x="610" y="385" width="70" height="40" rx="8" fill="#f3ead9"/><path d="M625 397h40m-40 10h28" stroke="#173f35" stroke-width="4" stroke-linecap="round"/>
+<text x="80" y="100" fill="#173f35" font-family="Arial" font-size="26" font-weight="700" letter-spacing="5">MAKE ROOM TO THINK</text>
+</svg>
